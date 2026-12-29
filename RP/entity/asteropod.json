@@ -1,0 +1,35 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "unikio_exog:asteropod",
+			"materials": {
+				"default": "entity_alphatest"
+			},
+			"textures": {
+				"default": "textures/unikio_exog/entity/asteropod"
+			},
+			"geometry": {
+				"default": "geometry.unikio_exog_asteropod"
+			},
+			"animations": {
+				"base": "animation.asteropod.base",
+				"walk": "animation.asteropod.walk",
+				"roll": "animation.asteropod.roll",
+				"unroll": "animation.asteropod.unroll",
+				"main": "controller.animation.asteropod.main"
+			},
+			"scripts": {
+				"animate": [
+					"main"
+				]
+			},
+			"render_controllers": [
+				"controller.render.asteropod"
+			],
+			"spawn_egg": {
+				"texture": "asteropod_spawn_egg"
+			}
+		}
+	}
+}

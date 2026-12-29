@@ -1,0 +1,268 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unikio_exog_asteropod",
+				"texture_width": 128,
+				"texture_height": 128,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 1.5,
+				"visible_bounds_offset": [
+					0,
+					0.25,
+					0
+				]
+			},
+			"bones": [
+				{
+					"name": "body",
+					"pivot": [
+						0,
+						2,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-4,
+								1,
+								-8
+							],
+							"size": [
+								8,
+								6,
+								16
+							],
+							"uv": [
+								0,
+								22
+							]
+						},
+						{
+							"origin": [
+								-4,
+								1,
+								-8
+							],
+							"size": [
+								8,
+								6,
+								16
+							],
+							"inflate": 0.2,
+							"uv": [
+								0,
+								0
+							]
+						}
+					]
+				},
+				{
+					"name": "left_leg_group",
+					"pivot": [
+						3.5,
+						1.5,
+						0
+					]
+				},
+				{
+					"name": "left_legs1",
+					"parent": "left_leg_group",
+					"pivot": [
+						3.5,
+						1.5,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								3.5,
+								-0.5,
+								-7.5
+							],
+							"size": [
+								0,
+								2,
+								15
+							],
+							"uv": [
+								0,
+								30
+							]
+						}
+					]
+				},
+				{
+					"name": "left_legs2",
+					"parent": "left_leg_group",
+					"pivot": [
+						3.5,
+						1.5,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								3.5,
+								-0.5,
+								-7.5
+							],
+							"size": [
+								0,
+								2,
+								15
+							],
+							"uv": [
+								0,
+								33
+							]
+						}
+					]
+				},
+				{
+					"name": "left_legs3",
+					"parent": "left_leg_group",
+					"pivot": [
+						3.5,
+						1.5,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								3.5,
+								-0.5,
+								-7.5
+							],
+							"size": [
+								0,
+								2,
+								15
+							],
+							"uv": [
+								0,
+								36
+							]
+						}
+					]
+				},
+				{
+					"name": "right_leg_group",
+					"pivot": [
+						-3.5,
+						1.5,
+						0
+					]
+				},
+				{
+					"name": "right_legs1",
+					"parent": "right_leg_group",
+					"pivot": [
+						-3.5,
+						1.5,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-3.5,
+								-0.5,
+								-7.5
+							],
+							"size": [
+								0,
+								2,
+								15
+							],
+							"uv": [
+								31,
+								30
+							]
+						}
+					]
+				},
+				{
+					"name": "right_legs2",
+					"parent": "right_leg_group",
+					"pivot": [
+						-3.5,
+						1.5,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-3.5,
+								-0.5,
+								-7.5
+							],
+							"size": [
+								0,
+								2,
+								15
+							],
+							"uv": [
+								31,
+								33
+							]
+						}
+					]
+				},
+				{
+					"name": "right_legs3",
+					"parent": "right_leg_group",
+					"pivot": [
+						-3.5,
+						1.5,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-3.5,
+								-0.5,
+								-7.5
+							],
+							"size": [
+								0,
+								2,
+								15
+							],
+							"uv": [
+								31,
+								36
+							]
+						}
+					]
+				},
+				{
+					"name": "rolled",
+					"pivot": [
+						0,
+						4,
+						0
+					],
+					"cubes": [
+						{
+							"origin": [
+								-4,
+								0,
+								-4
+							],
+							"size": [
+								8,
+								8,
+								8
+							],
+							"uv": [
+								0,
+								54
+							]
+						}
+					]
+				}
+			]
+		}
+	]
+}

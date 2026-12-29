@@ -1,0 +1,78 @@
+{
+	"num_mip_levels": 4,
+	"padding": 8,
+	"resource_pack_name": "Exogenesis",
+	"texture_name": "atlas.terrain",
+	"texture_data": {
+		"unikio_exog_exolith": {
+			"textures": {
+				"variations": [
+					{
+						"path": "textures/unikio_exog/blocks/exolith/exolith_0",
+						"weight": 3
+					},
+					{
+						"path": "textures/unikio_exog/blocks/exolith/exolith_1",
+						"weight": 1
+					},
+					{
+						"path": "textures/unikio_exog/blocks/exolith/exolith_2",
+						"weight": 1
+					},
+					{
+						"path": "textures/unikio_exog/blocks/exolith/exolith_3",
+						"weight": 1
+					},
+					{
+						"path": "textures/unikio_exog/blocks/exolith/exolith_4",
+						"weight": 1
+					},
+					{
+						"path": "textures/unikio_exog/blocks/exolith/exolith_5",
+						"weight": 1
+					},
+					{
+						"path": "textures/unikio_exog/blocks/exolith/exolith_6",
+						"weight": 1
+					},
+					{
+						"path": "textures/unikio_exog/blocks/exolith/exolith_7",
+						"weight": 1
+					},
+					{
+						"path": "textures/unikio_exog/blocks/exolith/exolith_8",
+						"weight": 1
+					}
+				]
+			}
+		},
+		"unikio_exog_smooth_exolith": {
+			"textures": "textures/unikio_exog/blocks/exolith/smooth_exolith"
+		},
+		"unikio_exog_exolith_bricks": {
+			"textures": "textures/unikio_exog/blocks/exolith/exolith_bricks"
+		},
+		"unikio_exog_chiseled_exolith": {
+			"textures": "textures/unikio_exog/blocks/exolith/chiseled_exolith"
+		},
+		"unikio_exog_exolith_iron_ore": {
+			"textures": "textures/unikio_exog/blocks/exolith/exolith_iron_ore"
+		},
+		"unikio_exog_vitrified_iron_block": {
+			"textures": "textures/unikio_exog/blocks/vitrified_iron_block"
+		},
+		"unikio_exog_astromoss": {
+			"textures": "textures/unikio_exog/blocks/astromoss"
+		},
+		"unikio_exog_short_astrograss": {
+			"textures": {
+				"path": "textures/unikio_exog/blocks/short_astrograss"
+			}
+		},
+		"unikio_exog_tall_astrograss": {
+			"textures": {
+				"path": "textures/unikio_exog/blocks/tall_astrograss"
+			}
+		}
+	}
+}

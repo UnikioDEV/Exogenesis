@@ -1,0 +1,39 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:client_entity": {
+		"description": {
+			"identifier": "unikio_exog:meteor",
+			"materials": {
+				"default": "entity_alphablend"
+			},
+			"textures": {
+				"default": "textures/unikio_exog/entity/meteor"
+			},
+			"geometry": {
+				"default": "geometry.unikio_exog_meteor"
+			},
+			"animations": {
+				"orientation": "animation.unikio_exog_meteor.orientation",
+				"particles": "animation.unikio_exog_meteor.particles",
+				"whistle": "animation.unikio_exog_meteor.whistle"
+			},
+			"scripts": {
+				"animate": [
+					"orientation",
+					"particles",
+					"whistle"
+				]
+			},
+			"particle_effects": {
+				"trail": "unikio_exog:meteor_trail",
+				"smoke": "unikio_exog:meteor_smoke"
+			},
+			"sound_effects": {
+				"whistle": "firework.launch"
+			},
+			"render_controllers": [
+				"controller.render.unikio_exog_meteor"
+			]
+		}
+	}
+}

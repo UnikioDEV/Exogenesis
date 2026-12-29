@@ -1,0 +1,13 @@
+{
+	"format_version": "1.17.41",
+	"minecraft:recipe_furnace": {
+		"description": {
+			"identifier": "unikio_exog:smooth_exolith_furnace"
+		},
+		"tags": [
+			"furnace"
+		],
+		"input": "unikio_exog:exolith",
+		"output": "unikio_exog:smooth_exolith"
+	}
+}

@@ -1,0 +1,14 @@
+{
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+        "description": {
+            "identifier": "unikio_exog:vein_medium"
+        },
+        "count": 8,
+        "replace_rules": [
+            {
+                "places_block": "unikio_exog:exolith"
+            }
+        ]
+    }
+}

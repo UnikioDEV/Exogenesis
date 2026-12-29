@@ -1,0 +1,11 @@
+{
+	"format_version": "1.13.0",
+	"minecraft:single_block_feature": {
+		"description": {
+			"identifier": "unikio_exog:meteorite_small_exolith"
+		},
+		"places_block": "unikio_exog:exolith",
+		"enforce_placement_rules": false,
+		"enforce_survivability_rules": false
+	}
+}

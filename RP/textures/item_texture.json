@@ -1,0 +1,12 @@
+{
+	"resource_pack_name": "Exogenesis",
+	"texture_name": "atlas.items",
+	"texture_data": {
+		"unikio_exog_vitrified_iron_ingot": {
+			"textures": "textures/unikio_exog/items/vitrified_iron_ingot"
+		},
+		"asteropod_spawn_egg": {
+			"textures": "textures/unikio_exog/items/asteropod_spawn_egg"
+		}
+	}
+}

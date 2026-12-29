@@ -1,0 +1,11 @@
+{
+	"format_version": "1.13.0",
+	"minecraft:single_block_feature": {
+		"description": {
+			"identifier": "unikio_exog:meteorite_small_iron"
+		},
+		"places_block": "unikio_exog:exolith_iron_ore",
+		"enforce_placement_rules": false,
+		"enforce_survivability_rules": false
+	}
+}

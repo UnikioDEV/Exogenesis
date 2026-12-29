@@ -1,0 +1,1094 @@
+{
+	"format_version": "1.26.70",
+	"minecraft:block": {
+		"description": {
+			"identifier": "unikio_exog:smooth_exolith_wall",
+			"menu_category": {
+				"category": "construction",
+				"group": "minecraft:itemGroup.name.walls"
+			},
+			"states": {
+				"unikio_exog:post": [
+					true,
+					false
+				],
+				"unikio_exog:north": [
+					"none",
+					"low",
+					"tall"
+				],
+				"unikio_exog:south": [
+					"none",
+					"low",
+					"tall"
+				],
+				"unikio_exog:east": [
+					"none",
+					"low",
+					"tall"
+				],
+				"unikio_exog:west": [
+					"none",
+					"low",
+					"tall"
+				]
+			},
+			"traits": {
+				"minecraft:connection": {
+					"enabled_states": [
+						"minecraft:cardinal_connections"
+					]
+				}
+			}
+		},
+		"components": {
+			"minecraft:geometry": {
+				"identifier": "geometry.unikio_exog_wall",
+				"bone_visibility": {
+					"post": "q.block_state('unikio_exog:post')",
+					"north_connection": "q.block_state('unikio_exog:north') != 'none'",
+					"north_connection_tall": "q.block_state('unikio_exog:north') == 'tall'",
+					"south_connection": "q.block_state('unikio_exog:south') != 'none'",
+					"south_connection_tall": "q.block_state('unikio_exog:south') == 'tall'",
+					"east_connection": "q.block_state('unikio_exog:east') != 'none'",
+					"east_connection_tall": "q.block_state('unikio_exog:east') == 'tall'",
+					"west_connection": "q.block_state('unikio_exog:west') != 'none'",
+					"west_connection_tall": "q.block_state('unikio_exog:west') == 'tall'"
+				}
+			},
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "unikio_exog_smooth_exolith",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:item_visual": {
+				"geometry": "geometry.unikio_exog_wall_item",
+				"material_instances": {
+					"*": {
+						"texture": "unikio_exog_smooth_exolith",
+						"render_method": "alpha_test"
+					}
+				}
+			},
+			"minecraft:connection_rule": {
+				"accepts_connections_from": "all"
+			},
+			"minecraft:neighbor_change": {
+				"neighbor_directions": [
+					"up",
+					"north",
+					"south",
+					"east",
+					"west"
+				]
+			},
+			"unikio_exog:wall": {},
+			"minecraft:liquid_detection": {
+				"detection_rules": [
+					{
+						"liquid_type": "water",
+						"can_contain_liquid": true
+					}
+				]
+			},
+			"minecraft:support": {
+				"shape": "fence"
+			},
+			"minecraft:destructible_by_mining": {
+				"base_time_to_destroy": 2
+			},
+			"minecraft:destructible_by_explosion": {
+				"explosion_resistance": 6
+			},
+			"minecraft:tags": [
+				"minecraft:is_pickaxe_item_destructible"
+			],
+			"minecraft:sound": {
+				"sound": "stone"
+			},
+			"minecraft:selection_box": {
+				"origin": [
+					-4,
+					0,
+					-4
+				],
+				"size": [
+					8,
+					16,
+					8
+				]
+			},
+			"minecraft:collision_box": [
+				{
+					"min": [
+						4,
+						0,
+						4
+					],
+					"max": [
+						12,
+						24,
+						12
+					]
+				}
+			]
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('unikio_exog:north') != 'none' && q.block_state('unikio_exog:south') == 'none' && q.block_state('unikio_exog:east') == 'none' && q.block_state('unikio_exog:west') == 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-4,
+							0,
+							-8
+						],
+						"size": [
+							8,
+							16,
+							12
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								0
+							],
+							"max": [
+								11,
+								24,
+								4
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') == 'none' && q.block_state('unikio_exog:south') != 'none' && q.block_state('unikio_exog:east') == 'none' && q.block_state('unikio_exog:west') == 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-4,
+							0,
+							-4
+						],
+						"size": [
+							8,
+							16,
+							12
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								12
+							],
+							"max": [
+								11,
+								24,
+								16
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') == 'none' && q.block_state('unikio_exog:south') == 'none' && q.block_state('unikio_exog:east') != 'none' && q.block_state('unikio_exog:west') == 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-8,
+							0,
+							-4
+						],
+						"size": [
+							12,
+							16,
+							8
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								12,
+								0,
+								5
+							],
+							"max": [
+								16,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') == 'none' && q.block_state('unikio_exog:south') == 'none' && q.block_state('unikio_exog:east') == 'none' && q.block_state('unikio_exog:west') != 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-4,
+							0,
+							-4
+						],
+						"size": [
+							12,
+							16,
+							8
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								0,
+								0,
+								5
+							],
+							"max": [
+								4,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') != 'none' && q.block_state('unikio_exog:south') != 'none' && q.block_state('unikio_exog:east') == 'none' && q.block_state('unikio_exog:west') == 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-4,
+							0,
+							-8
+						],
+						"size": [
+							8,
+							16,
+							16
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								0
+							],
+							"max": [
+								11,
+								24,
+								4
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								12
+							],
+							"max": [
+								11,
+								24,
+								16
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') != 'none' && q.block_state('unikio_exog:south') == 'none' && q.block_state('unikio_exog:east') != 'none' && q.block_state('unikio_exog:west') == 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-8,
+							0,
+							-8
+						],
+						"size": [
+							12,
+							16,
+							12
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								0
+							],
+							"max": [
+								11,
+								24,
+								4
+							]
+						},
+						{
+							"min": [
+								12,
+								0,
+								5
+							],
+							"max": [
+								16,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') == 'none' && q.block_state('unikio_exog:south') != 'none' && q.block_state('unikio_exog:east') != 'none' && q.block_state('unikio_exog:west') == 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-8,
+							0,
+							-4
+						],
+						"size": [
+							12,
+							16,
+							12
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								12
+							],
+							"max": [
+								11,
+								24,
+								16
+							]
+						},
+						{
+							"min": [
+								12,
+								0,
+								5
+							],
+							"max": [
+								16,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') != 'none' && q.block_state('unikio_exog:south') == 'none' && q.block_state('unikio_exog:east') == 'none' && q.block_state('unikio_exog:west') != 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-4,
+							0,
+							-8
+						],
+						"size": [
+							12,
+							16,
+							12
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								0
+							],
+							"max": [
+								11,
+								24,
+								4
+							]
+						},
+						{
+							"min": [
+								0,
+								0,
+								5
+							],
+							"max": [
+								4,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') == 'none' && q.block_state('unikio_exog:south') != 'none' && q.block_state('unikio_exog:east') == 'none' && q.block_state('unikio_exog:west') != 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-4,
+							0,
+							-4
+						],
+						"size": [
+							12,
+							16,
+							12
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								12
+							],
+							"max": [
+								11,
+								24,
+								16
+							]
+						},
+						{
+							"min": [
+								0,
+								0,
+								5
+							],
+							"max": [
+								4,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') == 'none' && q.block_state('unikio_exog:south') == 'none' && q.block_state('unikio_exog:east') != 'none' && q.block_state('unikio_exog:west') != 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-8,
+							0,
+							-4
+						],
+						"size": [
+							16,
+							16,
+							8
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								12,
+								0,
+								5
+							],
+							"max": [
+								16,
+								24,
+								11
+							]
+						},
+						{
+							"min": [
+								0,
+								0,
+								5
+							],
+							"max": [
+								4,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') != 'none' && q.block_state('unikio_exog:south') != 'none' && q.block_state('unikio_exog:east') != 'none' && q.block_state('unikio_exog:west') == 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-8,
+							0,
+							-8
+						],
+						"size": [
+							12,
+							16,
+							16
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								0
+							],
+							"max": [
+								11,
+								24,
+								4
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								12
+							],
+							"max": [
+								11,
+								24,
+								16
+							]
+						},
+						{
+							"min": [
+								12,
+								0,
+								5
+							],
+							"max": [
+								16,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') != 'none' && q.block_state('unikio_exog:south') != 'none' && q.block_state('unikio_exog:east') == 'none' && q.block_state('unikio_exog:west') != 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-4,
+							0,
+							-8
+						],
+						"size": [
+							12,
+							16,
+							16
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								0
+							],
+							"max": [
+								11,
+								24,
+								4
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								12
+							],
+							"max": [
+								11,
+								24,
+								16
+							]
+						},
+						{
+							"min": [
+								0,
+								0,
+								5
+							],
+							"max": [
+								4,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') != 'none' && q.block_state('unikio_exog:south') == 'none' && q.block_state('unikio_exog:east') != 'none' && q.block_state('unikio_exog:west') != 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-8,
+							0,
+							-8
+						],
+						"size": [
+							16,
+							16,
+							12
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								0
+							],
+							"max": [
+								11,
+								24,
+								4
+							]
+						},
+						{
+							"min": [
+								12,
+								0,
+								5
+							],
+							"max": [
+								16,
+								24,
+								11
+							]
+						},
+						{
+							"min": [
+								0,
+								0,
+								5
+							],
+							"max": [
+								4,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') == 'none' && q.block_state('unikio_exog:south') != 'none' && q.block_state('unikio_exog:east') != 'none' && q.block_state('unikio_exog:west') != 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-8,
+							0,
+							-4
+						],
+						"size": [
+							16,
+							16,
+							12
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								12
+							],
+							"max": [
+								11,
+								24,
+								16
+							]
+						},
+						{
+							"min": [
+								12,
+								0,
+								5
+							],
+							"max": [
+								16,
+								24,
+								11
+							]
+						},
+						{
+							"min": [
+								0,
+								0,
+								5
+							],
+							"max": [
+								4,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') != 'none' && q.block_state('unikio_exog:south') != 'none' && q.block_state('unikio_exog:east') != 'none' && q.block_state('unikio_exog:west') != 'none'",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-8,
+							0,
+							-8
+						],
+						"size": [
+							16,
+							16,
+							16
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								4,
+								0,
+								4
+							],
+							"max": [
+								12,
+								24,
+								12
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								0
+							],
+							"max": [
+								11,
+								24,
+								4
+							]
+						},
+						{
+							"min": [
+								5,
+								0,
+								12
+							],
+							"max": [
+								11,
+								24,
+								16
+							]
+						},
+						{
+							"min": [
+								12,
+								0,
+								5
+							],
+							"max": [
+								16,
+								24,
+								11
+							]
+						},
+						{
+							"min": [
+								0,
+								0,
+								5
+							],
+							"max": [
+								4,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') != 'none' && q.block_state('unikio_exog:south') != 'none' && q.block_state('unikio_exog:east') == 'none' && q.block_state('unikio_exog:west') == 'none' && !q.block_state('unikio_exog:post')",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-3,
+							0,
+							-8
+						],
+						"size": [
+							6,
+							16,
+							16
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								5,
+								0,
+								0
+							],
+							"max": [
+								11,
+								24,
+								16
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') == 'none' && q.block_state('unikio_exog:south') == 'none' && q.block_state('unikio_exog:east') != 'none' && q.block_state('unikio_exog:west') != 'none' && !q.block_state('unikio_exog:post')",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-8,
+							0,
+							-3
+						],
+						"size": [
+							16,
+							16,
+							6
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								0,
+								0,
+								5
+							],
+							"max": [
+								16,
+								24,
+								11
+							]
+						}
+					]
+				}
+			},
+			{
+				"condition": "q.block_state('unikio_exog:north') != 'none' && q.block_state('unikio_exog:south') != 'none' && q.block_state('unikio_exog:east') != 'none' && q.block_state('unikio_exog:west') != 'none' && !q.block_state('unikio_exog:post')",
+				"components": {
+					"minecraft:selection_box": {
+						"origin": [
+							-8,
+							0,
+							-8
+						],
+						"size": [
+							16,
+							16,
+							16
+						]
+					},
+					"minecraft:collision_box": [
+						{
+							"min": [
+								5,
+								0,
+								0
+							],
+							"max": [
+								11,
+								24,
+								16
+							]
+						},
+						{
+							"min": [
+								0,
+								0,
+								5
+							],
+							"max": [
+								16,
+								24,
+								11
+							]
+						}
+					]
+				}
+			}
+		]
+	}
+}

@@ -1,0 +1,13 @@
+{
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+        "description": {
+            "identifier": "unikio_exog:meteorite_medium_iron"
+        },
+        "features": [
+            "unikio_exog:meteorite_medium_exolith",
+            "unikio_exog:meteorite_medium_ore_veins"
+        ],
+        "early_out": "none"
+    }
+}

@@ -1,0 +1,47 @@
+{
+	"format_version": [
+		1,
+		1,
+		0
+	],
+	"unikio_exog:exolith": {
+		"sound": "stone",
+		"textures": "unikio_exog_exolith",
+		"isotropic": true
+	},
+	"unikio_exog:smooth_exolith": {
+		"sound": "stone",
+		"textures": "unikio_exog_smooth_exolith"
+	},
+	"unikio_exog:exolith_bricks": {
+		"sound": "stone",
+		"textures": "unikio_exog_exolith_bricks"
+	},
+	"unikio_exog:chiseled_exolith": {
+		"sound": "stone",
+		"textures": "unikio_exog_chiseled_exolith"
+	},
+	"unikio_exog:exolith_iron_ore": {
+		"sound": "stone",
+		"textures": "unikio_exog_exolith_iron_ore"
+	},
+	"unikio_exog:vitrified_iron_block": {
+		"sound": "iron",
+		"textures": "unikio_exog_vitrified_iron_block"
+	},
+	"unikio_exog:smooth_exolith_wall": {
+		"sound": "stone"
+	},
+	"unikio_exog:astromoss": {
+		"sound": "moss_block"
+	},
+	"unikio_exog:astromoss_carpet": {
+		"sound": "moss_block"
+	},
+	"unikio_exog:short_astrograss": {
+		"sound": "grass"
+	},
+	"unikio_exog:tall_astrograss": {
+		"sound": "grass"
+	}
+}

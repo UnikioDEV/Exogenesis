@@ -1,0 +1,17 @@
+{
+	"format_version": "1.13.0",
+	"minecraft:ore_feature": {
+		"description": {
+			"identifier": "unikio_exog:vein_iron"
+		},
+		"count": 5,
+		"replace_rules": [
+			{
+				"places_block": "unikio_exog:exolith_iron_ore",
+				"may_replace": [
+					"unikio_exog:exolith"
+				]
+			}
+		]
+	}
+}

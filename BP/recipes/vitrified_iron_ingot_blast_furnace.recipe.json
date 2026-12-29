@@ -1,0 +1,13 @@
+{
+	"format_version": "1.17.41",
+	"minecraft:recipe_furnace": {
+		"description": {
+			"identifier": "unikio_exog:vitrified_iron_ingot_blast_furnace"
+		},
+		"tags": [
+			"blast_furnace"
+		],
+		"input": "unikio_exog:exolith_iron_ore",
+		"output": "unikio_exog:vitrified_iron_ingot"
+	}
+}

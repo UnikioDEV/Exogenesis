@@ -1,0 +1,15 @@
+pack.name=Exogenesis RP
+pack.description=Exogenesis Add-on | WIP
+tile.unikio_exog:exolith.name=Exolith
+tile.unikio_exog:smooth_exolith.name=Smooth Exolith
+tile.unikio_exog:exolith_bricks.name=Exolith Bricks
+tile.unikio_exog:chiseled_exolith.name=Chiseled Exolith
+tile.unikio_exog:exolith_iron_ore.name=Exolith Iron Ore
+item.unikio_exog:vitrified_iron_ingot=Vitrified Iron Ingot
+item.spawn_egg.entity.unikio_exog:meteor.name=Spawn Meteor
+entity.unikio_exog:meteor.name=Meteor
+tile.unikio_exog:vitrified_iron_block.name=Vitrified Iron Block
+item.spawn_egg.entity.unikio_exog:asteropod.name=Spawn Asteropod
+entity.unikio_exog:asteropod.name=Asteropod
+tile.unikio_exog:smooth_exolith_wall.name=Smooth Exolith Wall
+tile.unikio_exog:astromoss.name=Astromoss

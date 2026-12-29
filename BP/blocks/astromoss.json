@@ -1,0 +1,42 @@
+{
+	"format_version": "1.26.70",
+	"minecraft:block": {
+		"description": {
+			"identifier": "unikio_exog:astromoss",
+			"menu_category": {
+				"category": "nature"
+			}
+		},
+		"components": {
+			"minecraft:geometry": "minecraft:geometry.full_block",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "unikio_exog_astromoss",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:destructible_by_mining": {
+				"base_time_to_destroy": 0.1
+			},
+			"minecraft:destructible_by_explosion": {
+				"explosion_resistance": 2.5
+			},
+			"minecraft:map_color": "#5b3f6e",
+			"unikio_exog:moss_spread": {
+				"replaceable": [
+					"unikio_exog:exolith"
+				],
+				"vegetation": [
+					"unikio_exog:astromoss_carpet",
+					"unikio_exog:short_astrograss",
+					"unikio_exog:tall_astrograss"
+				],
+				"vegetation_chances": [
+					0.156,
+					0.313,
+					0.063
+				]
+			}
+		}
+	}
+}

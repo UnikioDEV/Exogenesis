@@ -1,0 +1,25 @@
+{
+	"format_version": "1.17.41",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "unikio_exog:vitridied_iron_block_crafting_table"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"pattern": [
+			"###",
+			"###",
+			"###"
+		],
+		"key": {
+			"#": {
+				"item": "unikio_exog:vitrified_iron_ingot"
+			}
+		},
+		"result": {
+			"item": "unikio_exog:vitrified_iron_block",
+			"count": 4
+		}
+	}
+}

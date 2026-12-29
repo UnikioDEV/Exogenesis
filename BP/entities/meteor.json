@@ -1,0 +1,156 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:entity": {
+		"description": {
+			"identifier": "unikio_exog:meteor",
+			"is_spawnable": false,
+			"is_summonable": true,
+			"is_experimental": false,
+			"properties": {
+				"unikio_exog:size": {
+					"type": "enum",
+					"values": [
+						"small",
+						"medium",
+						"large",
+						"colossal"
+					],
+					"default": "medium",
+					"client_sync": true
+				},
+				"unikio_exog:pitch": {
+					"type": "int",
+					"range": [
+						0,
+						90
+					],
+					"default": 50,
+					"client_sync": true
+				}
+			}
+		},
+		"component_groups": {
+			"unikio_exog:size_small": {
+				"minecraft:scale": {
+					"value": 0.8
+				},
+				"minecraft:collision_box": {
+					"width": 0.1,
+					"height": 0.1
+				}
+			},
+			"unikio_exog:size_medium": {
+				"minecraft:scale": {
+					"value": 1.2
+				},
+				"minecraft:collision_box": {
+					"width": 0.1,
+					"height": 0.1
+				}
+			},
+			"unikio_exog:size_large": {
+				"minecraft:scale": {
+					"value": 1.5
+				},
+				"minecraft:collision_box": {
+					"width": 0.1,
+					"height": 0.1
+				}
+			},
+			"unikio_exog:size_colossal": {
+				"minecraft:scale": {
+					"value": 2.2
+				},
+				"minecraft:collision_box": {
+					"width": 0.1,
+					"height": 0.1
+				}
+			},
+			"unikio_exog:despawn": {
+				"minecraft:instant_despawn": {}
+			}
+		},
+		"components": {
+			"minecraft:type_family": {
+				"family": [
+					"meteor"
+				]
+			},
+			"minecraft:damage_sensor": {
+				"triggers": {
+					"cause": "all",
+					"deals_damage": false
+				}
+			},
+			"minecraft:collision_box": {
+				"width": 1,
+				"height": 1
+			},
+			"minecraft:physics": {
+				"has_gravity": false,
+				"has_collision": true
+			},
+			"minecraft:pushable": {
+				"is_pushable": false,
+				"is_pushable_by_piston": false
+			},
+			"minecraft:timer": {
+				"time": 60,
+				"looping": false,
+				"time_down_event": {
+					"event": "unikio_exog:despawn",
+					"target": "self"
+				}
+			}
+		},
+		"events": {
+			"unikio_exog:size_small": {
+				"set_property": {
+					"unikio_exog:size": "small"
+				},
+				"add": {
+					"component_groups": [
+						"unikio_exog:size_small"
+					]
+				}
+			},
+			"unikio_exog:size_medium": {
+				"set_property": {
+					"unikio_exog:size": "medium"
+				},
+				"add": {
+					"component_groups": [
+						"unikio_exog:size_medium"
+					]
+				}
+			},
+			"unikio_exog:size_large": {
+				"set_property": {
+					"unikio_exog:size": "large"
+				},
+				"add": {
+					"component_groups": [
+						"unikio_exog:size_large"
+					]
+				}
+			},
+			"unikio_exog:size_colossal": {
+				"set_property": {
+					"unikio_exog:size": "colossal"
+				},
+				"add": {
+					"component_groups": [
+						"unikio_exog:size_colossal"
+					]
+				}
+			},
+			"unikio_exog:despawn": {
+				"add": {
+					"component_groups": [
+						"unikio_exog:despawn"
+					]
+				}
+			}
+		}
+	}
+}

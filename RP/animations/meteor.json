@@ -1,0 +1,42 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.unikio_exog_meteor.orientation": {
+			"loop": true,
+			"bones": {
+				"meteor": {
+					"rotation": [
+						"q.property('unikio_exog:pitch')",
+						0,
+						0
+					]
+				}
+			}
+		},
+		"animation.unikio_exog_meteor.particles": {
+			"loop": true,
+			"animation_length": 0.5,
+			"particle_effects": {
+				"0.0": [
+					{
+						"effect": "trail",
+						"locator": "particle"
+					},
+					{
+						"effect": "smoke",
+						"locator": "particle"
+					}
+				]
+			}
+		},
+		"animation.unikio_exog_meteor.whistle": {
+			"loop": true,
+			"animation_length": 1.2,
+			"sound_effects": {
+				"0.0": {
+					"effect": "whistle"
+				}
+			}
+		}
+	}
+}

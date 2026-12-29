@@ -1,0 +1,59 @@
+{
+	"format_version": "1.10.0",
+	"animation_controllers": {
+		"controller.animation.asteropod.main": {
+			"initial_state": "default",
+			"states": {
+				"default": {
+					"animations": [
+						"base"
+					],
+					"transitions": [
+						{
+							"rolled": "q.property('unikio_exog:rolled')"
+						},
+						{
+							"walking": "q.modified_move_speed > 0.05"
+						}
+					]
+				},
+				"walking": {
+					"animations": [
+						"walk"
+					],
+					"transitions": [
+						{
+							"rolled": "q.property('unikio_exog:rolled')"
+						},
+						{
+							"default": "q.modified_move_speed <= 0.05"
+						}
+					]
+				},
+				"rolled": {
+					"animations": [
+						"roll"
+					],
+					"transitions": [
+						{
+							"unrolling": "!q.property('unikio_exog:rolled')"
+						}
+					]
+				},
+				"unrolling": {
+					"animations": [
+						"unroll"
+					],
+					"transitions": [
+						{
+							"rolled": "q.property('unikio_exog:rolled')"
+						},
+						{
+							"default": "q.all_animations_finished"
+						}
+					]
+				}
+			}
+		}
+	}
+}

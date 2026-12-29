@@ -1,0 +1,59 @@
+{
+	"format_version": "1.26.70",
+	"minecraft:block": {
+		"description": {
+			"identifier": "unikio_exog:exolith_bricks",
+			"menu_category": {
+				"category": "nature",
+				"group": "minecraft:itemGroup.name.stone"
+			}
+		},
+		"components": {
+			"minecraft:display_name": "tile.unikio_exog:exolith_bricks.name",
+			"minecraft:geometry": "minecraft:geometry.full_block",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "unikio_exog_exolith_bricks",
+					"render_method": "opaque"
+				}
+			},
+			"minecraft:collision_box": true,
+			"minecraft:selection_box": true,
+			"minecraft:destructible_by_mining": {
+				"base_time_to_destroy": 13.3,
+				"item_specific_speeds": [
+					{
+						"destroy_speed": 4,
+						"item": {
+							"tags": "q.all_tags('minecraft:is_tool', 'minecraft:is_pickaxe')"
+						}
+					}
+				]
+			},
+			"minecraft:destructible_by_explosion": {
+				"explosion_resistance": 20
+			},
+			"minecraft:flammable": false,
+			"minecraft:friction": 0.4,
+			"minecraft:light_dampening": 15,
+			"minecraft:light_emission": 0,
+			"minecraft:movable": {
+				"movement_type": "push_pull"
+			},
+			"minecraft:redstone_conductivity": {
+				"redstone_conductor": true
+			},
+			"minecraft:sound": {
+				"sound": "stone"
+			},
+			"minecraft:instrument_sound": {
+				"up": "note.bd"
+			},
+			"minecraft:map_color": "#6b6560",
+			"minecraft:tags": [
+				"minecraft:is_pickaxe_item_destructible"
+			],
+			"minecraft:loot": "loot_tables/unikio_exog/blocks/exolith_bricks.json"
+		}
+	}
+}
